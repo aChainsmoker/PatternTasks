@@ -17,6 +17,7 @@ public class Library
         var serializer = new XmlSerializer(typeof(List<Book>));
         using var stringWriter = new StringWriter();
         serializer.Serialize(stringWriter, _books);
+        
         return stringWriter.ToString();
     }
 }
