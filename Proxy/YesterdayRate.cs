@@ -6,6 +6,7 @@ public class YesterdayRate : IYesterdayRate
     {
         var random = new Random();
         var rate = random.NextSingle() + random.NextSingle();
+        
         return (decimal)rate;
     }
 }
