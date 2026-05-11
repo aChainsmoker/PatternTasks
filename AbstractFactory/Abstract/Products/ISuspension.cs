@@ -1,5 +1,5 @@
 ﻿namespace AbstractFactory.Abstract.Products;
 
-public interface ISuspension : ILogName
+public interface ISuspension
 {
 }

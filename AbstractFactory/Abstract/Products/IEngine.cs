@@ -1,5 +1,5 @@
 ﻿namespace AbstractFactory.Abstract.Products;
 
-public interface IEngine : ILogName
+public interface IEngine
 {
 }

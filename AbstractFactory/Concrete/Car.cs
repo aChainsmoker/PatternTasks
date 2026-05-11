@@ -18,8 +18,8 @@ public class Car
 
     public void GetSpecification()
     {
-        _engine.LogName();
-        _wheel.LogName();
-        _suspension.LogName();
+        Console.WriteLine(_engine.GetType().Name);
+        Console.WriteLine(_wheel.GetType().Name);
+        Console.WriteLine(_suspension.GetType().Name);
     }
 }
