@@ -4,6 +4,7 @@ using AbstractFactory.Concrete.Factories.Extra;
 using AbstractFactory.Concrete.Factories.Standart;
 using Adapter;
 using Adapter.Models;
+using Facade;
 
 var economyFactory = new EconomyFactory();
 var economyCar = new Car(economyFactory);
@@ -44,3 +45,31 @@ var library = new Library(books);
 var adapter = new LibraryToBookAnalyzerAdapter();
 var oldestBook = adapter.GetOldestBook(library.GetBooksXml());
 Console.WriteLine(oldestBook.Title);
+
+
+var videoFiles = new VideoFile[]
+{
+    new VideoFile("file1"),
+    new VideoFile("file2"),
+    new VideoFile("file3"),
+};
+var videoConverter = new VideoConverter();
+var simpleConverter = new SimpleConverter(videoConverter, videoFiles);
+simpleConverter.Convert("file1", "mpeg4");
+Console.WriteLine($"{videoFiles[0].FileName} in codec {videoFiles[0].Codec.GetType().Name}");
+simpleConverter.Convert("file2", "ogg");
+Console.WriteLine($"{videoFiles[1].FileName} in codec {videoFiles[1].Codec.GetType().Name}");
+try
+{
+    simpleConverter.Convert("file3", "asd");
+}
+catch (ArgumentNullException e)
+{
+    Console.WriteLine("No such file was found");
+}
+catch (ArgumentException e)
+{
+    Console.WriteLine(e.Message);
+}
+
+
