@@ -10,6 +10,7 @@
 
     <ItemGroup>
       <ProjectReference Include="..\AbstractFactory\AbstractFactory.csproj" />
+      <ProjectReference Include="..\Adapter\Adapter.csproj" />
     </ItemGroup>
 
 </Project>
