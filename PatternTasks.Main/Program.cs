@@ -5,6 +5,7 @@ using AbstractFactory.Concrete.Factories.Standart;
 using Adapter;
 using Adapter.Models;
 using Facade;
+using Proxy;
 
 var economyFactory = new EconomyFactory();
 var economyCar = new Car(economyFactory);
@@ -73,3 +74,6 @@ catch (ArgumentException e)
 }
 
 
+var yesterdayRate = new YesterdayRateProxy();
+Console.WriteLine(yesterdayRate.GetRate());
+Console.WriteLine(yesterdayRate.GetRate());

@@ -8,6 +8,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Adapter", "Adapter\Adapter.
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Facade", "Facade\Facade.csproj", "{7FB34095-C410-44B4-81D5-7B4A05165541}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Proxy", "Proxy\Proxy.csproj", "{206BAF4F-8E2C-470E-8C26-EA66EF023855}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -30,5 +32,9 @@ Global
 		{7FB34095-C410-44B4-81D5-7B4A05165541}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7FB34095-C410-44B4-81D5-7B4A05165541}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7FB34095-C410-44B4-81D5-7B4A05165541}.Release|Any CPU.Build.0 = Release|Any CPU
+		{206BAF4F-8E2C-470E-8C26-EA66EF023855}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{206BAF4F-8E2C-470E-8C26-EA66EF023855}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{206BAF4F-8E2C-470E-8C26-EA66EF023855}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{206BAF4F-8E2C-470E-8C26-EA66EF023855}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
